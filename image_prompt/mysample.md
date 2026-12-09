@@ -87,3 +87,41 @@
 背景の余白には、控えめな波線や3つのドット（・・・）の装飾が散りばめられている。
 モダンでミニマルなフラットデザイン、横長（16:9）。
 ```
+
+![vecror](./img/character_sheet.webp)
+
+```
+タスク： 日本の連載漫画企画書用の完全なキャラクター設定画（キャラクターシート）を作成する。
+
+被写体： すべてのコマ・図版において同一のオリジナルキャラクターである24歳の成人コミュニティラジオ局リポーター。逆三角形（ハート型）の輪郭、左分けの黒髪ショートヘア、琥珀色の瞳、胸元にオレンジ色のラインが1本入ったネイビーのフィールドジャケット、グレーのワイドトラウザーズ、白いスニーカーを着用し、右腰に小型の赤いオーディオレコーダーを装着している。
+
+背景・用途： 漫画家、編集者、および作画アシスタントが、連載会議や第1話以降の執筆において主人公の作画・設定を一貫して維持するために使用する。
+
+スタイル： 力強い黒のインク線、抑えめなフラット彩色、さりげない紙の質感、明確な衣装構造、豊かな表情演技を備えた現代的な日本の漫画コンセプトアート。既存のいかなる作品や作家とも無関係な独自のビジュアルアイデンティティを持つこと。
+
+構図： 横長（3:2）のプロダクションボード形式のレイアウトを使用する。中央よりやや左に全身の立ち絵（メインビュー）を大きく配置し、そのほかにやや小さめの斜め後ろ姿（三面図的バックビュー）、肩から上の表情集4種、ジャケットとレコーダーの個別ディテール図、コンパクトなカラーパレット、そして同じキャラクターがレコーダーを手に持つ夕方の取材シーン（小カット）を1点配置する。明確な視線誘導・情報階層、ゆとりのある余白（ガター）、各パーツをつなぐ引き出し線を設け、手や小物の細部まで確認できるように描くこと。
+
+ライティング： 基本の設定画部分には均一な昼光（自然光）を用い、夕方の取材シーンの小カット内にはブルーアワーの街並みの環境光を取り入れる。コットン、ナイロン、金属、肌、髪の質感を正確に描き分けること。
+
+制約事項： すべてのアングルおよびシーンにおいて、顔の輪郭、目の間隔、髪の分け目、ジャケットのライン、体型バランス、レコーダーの装着位置を完全に統一する。対応する各エリアの横に「基本設定」「表情」「衣装」「小物」の日本語ラベルを正確に表記する。すべての人物、表情、ディテール、シーン、ラベル、空間的配置関係を維持すること。オリジナルの成人キャラクターとし、個人名、放送局名、コールサイン、放送周波数の代わりに一般的な役割名を使用すること。実在のロゴ、著作権で保護されたキャラクター、既存作品の衣装、現存する作家の模倣、透かし（ウォーターマーク）、パーツのめり込み（クリッピング）、余分な手足、小物の重複は避けること。
+
+出力： 編集者とアシスタントが一緒に確認するのに適した、4つの日本語ラベルすべてが明瞭に判読できる高精細な横長（3:2）の漫画用キャラクターバイブル1枚。
+```
+
+```
+Task: Create a complete character sheet for a Japanese serialized manga proposal.
+
+Subject: The same original 24-year-old adult community-radio reporter in every panel, with a heart-shaped face, short black hair parted left, amber eyes, a navy field jacket with one orange chest stripe, gray wide trousers, white sneakers, and a compact red audio recorder worn at the right hip.
+
+Context: A manga creator, editor, and drawing assistants will use this sheet to keep the protagonist consistent during a serialization meeting and later chapters.
+
+Style: Contemporary Japanese manga concept art with confident black ink, restrained flat color, subtle paper grain, clear costume construction, expressive acting, and an original visual identity unrelated to any existing series or artist.
+
+Composition: Use a landscape 3:2 production-board layout. Place one dominant full-body standing view left of center, a smaller three-quarter back view, four head-and-shoulder expressions, separated jacket and recorder details, a compact color palette, and one small evening reporting scene with the same character holding the recorder. Keep a clear hierarchy, generous gutters, connector lines, and inspectable hands and props.
+
+Lighting: Even daylight for the reference views, plus a blue-hour street ambience inside the small reporting scene; preserve accurate cotton, nylon, metal, skin, and hair materials.
+
+Constraints: Keep the identical face shape, eye spacing, hair part, jacket stripe, body proportions, and recorder position in every view and scene. Render the exact Japanese labels “基本設定”, “表情”, “衣装”, and “小物” beside their matching regions. Retain every person, expression, detail, scene, label, and spatial relationship. Use an original adult character; use generic role descriptors instead of personal names, station names, call signs, or broadcast frequencies; avoid real logos, protected characters, franchise costumes, living-artist imitation, watermarks, clipping, extra limbs, and duplicated props.
+
+Output: One high-detail landscape 3:2 manga character bible with all four Japanese labels readable, suitable for an editor and assistants to inspect together.
+```
