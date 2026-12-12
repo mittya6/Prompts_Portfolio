@@ -6,6 +6,9 @@ npx impeccable install
 taste skill
 https://www.tasteskill.dev/
 
+UI UX Pro Max
+https://github.com/nextlevelbuilder/ui-ux-pro-max-skill
+
 emilkowalski / skills
 https://github.com/emilkowalski/skills
 
