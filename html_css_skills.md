@@ -9,6 +9,10 @@ https://www.tasteskill.dev/
 UI UX Pro Max
 https://github.com/nextlevelbuilder/ui-ux-pro-max-skill
 
+
+awesome-design-md
+https://github.com/voltagent/awesome-design-md
+
 emilkowalski / skills
 https://github.com/emilkowalski/skills
 
