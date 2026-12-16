@@ -125,3 +125,34 @@ Constraints: Keep the identical face shape, eye spacing, hair part, jacket strip
 
 Output: One high-detail landscape 3:2 manga character bible with all four Japanese labels readable, suitable for an editor and assistants to inspect together.
 ```
+
+
+
+![vecror](./img/bold_line.webp)
+
+```
+以下の条件でキャラクター画像を作って
+
+
+■キャラクター（ここだけ自分用に書き換える）
+・髪: 水色の短いくせ毛。耳が少し出る長さで、毛先は内側に丸まる。色は1色だけ
+・肌: 薄い肌色
+・服: 白い大きめのパーカー（長袖）、濃紺のズボン、紺のスニーカー
+
+■絵柄
+・とてもシンプルな手描き風のイラスト。4頭身くらいの、すらりとした体つき
+・顔は、黒い点の目が2つだけ。鼻と口は描かない
+・手は、指を分けない丸い形
+
+■構図
+・全身。斜め左向きで、腕を下ろしてまっすぐ立つ
+・余白をとって中央に置く。描くのは1人だけ
+
+■線と塗り
+・太い手描きの黒いマーカー線。端は丸く、少し揺れる
+・線が出会う所に、小さな切れ目を残す
+・塗りはフラット。影・グラデーション・質感は入れない
+
+■背景
+・緑一色。ほかには何も描かない
+```
